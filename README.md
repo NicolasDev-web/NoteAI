@@ -13,6 +13,12 @@ A local-first, AI-powered note-taking desktop app built with **Tauri 2**, **Reac
 - **Hardware-aware model recommendation** — detects available RAM and suggests a suitable local model on first run.
 - **Fully offline AI inference**: a `llama-server` sidecar process is spawned on demand (lazy load, auto-shutdown after idle), talking to the app over loopback HTTP with streaming responses.
 
+## Screenshots
+
+| Notes & groups sidebar | AI chat grounded in the note | Streaming response |
+|---|---|---|
+| ![Home screen with sidebar, groups and notes list](docs/screenshots/home.png) | ![Side chat panel answering a question about the open note](docs/screenshots/ai-chat-1.png) | ![Side chat panel with a longer streamed answer](docs/screenshots/ai-chat-2.png) |
+
 ## Tech stack
 
 | Layer | Technology |
