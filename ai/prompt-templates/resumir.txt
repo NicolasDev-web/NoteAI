@@ -1,0 +1,3 @@
+Resuma o texto abaixo em português, de forma concisa e fiel ao conteúdo. Mantenha os pontos principais e responda apenas com o resumo.
+
+{{TEXT}}

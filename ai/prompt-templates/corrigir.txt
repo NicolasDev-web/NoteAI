@@ -1,0 +1,3 @@
+Corrija erros de ortografia e gramática do texto abaixo, preservando o sentido e o tom original. Responda apenas com o texto corrigido, sem comentários.
+
+{{TEXT}}

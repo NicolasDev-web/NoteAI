@@ -1,0 +1,29 @@
+# Modelos GGUF baixados em runtime — nunca versionados (2-6 GB cada)
+models/
+# Binários do sidecar llama-server compilados por plataforma
+src-tauri/binaries/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

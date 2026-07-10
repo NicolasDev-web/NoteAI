@@ -1,0 +1,3 @@
+Traduza o texto abaixo para {{PARAM}}, preservando o sentido, o tom e a formatação. Responda apenas com a tradução, sem comentários.
+
+{{TEXT}}

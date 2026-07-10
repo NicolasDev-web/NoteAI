@@ -1,0 +1,36 @@
+{
+  "$comment": "Fonte da verdade dos modelos que o app sabe baixar/usar. No MVP só o default é usado. RAM em MB. TODO(v0.2): lógica de seleção automática por RAM lê este arquivo.",
+  "default": "qwen3-4b-q4",
+  "models": [
+    {
+      "id": "qwen3-4b-q4",
+      "name": "Qwen3 4B (Q4_K_M)",
+      "license": "Apache-2.0",
+      "quantization": "Q4_K_M",
+      "min_ram_mb": 3072,
+      "file": "qwen3-4b-q4_k_m.gguf",
+      "url": "  ",
+      "recommended": true
+    },
+    {
+      "id": "phi-4-mini-q4",
+      "name": "Phi-4-mini (Q4_K_M)",
+      "license": "MIT",
+      "quantization": "Q4_K_M",
+      "min_ram_mb": 2560,
+      "file": "phi-4-mini-q4_k_m.gguf",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct-gguf",
+      "note": "Alvo de máquinas modestas (<8GB livres)."
+    },
+    {
+      "id": "qwen3-8b-q4",
+      "name": "Qwen3 8B (Q4_K_M)",
+      "license": "Apache-2.0",
+      "quantization": "Q4_K_M",
+      "min_ram_mb": 6144,
+      "file": "qwen3-8b-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf",
+      "note": "Modelo 'Pro' para >16GB RAM ou GPU."
+    }
+  ]
+}

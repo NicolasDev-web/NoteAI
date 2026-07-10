@@ -1,0 +1,3 @@
+Explique o texto abaixo em português, de forma clara e concisa, como se estivesse ensinando alguém leigo no assunto. Responda apenas com a explicação, sem comentários adicionais.
+
+{{TEXT}}

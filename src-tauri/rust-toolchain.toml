@@ -1,0 +1,5 @@
+# Fixa o toolchain MSVC para este projeto (Tauri no Windows exige o linker MSVC).
+# Evita o erro "dlltool.exe not found" que ocorre com o toolchain GNU.
+[toolchain]
+channel = "stable-x86_64-pc-windows-msvc"
+components = ["rustfmt", "clippy"]

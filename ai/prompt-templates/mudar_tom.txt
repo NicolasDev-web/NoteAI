@@ -1,0 +1,3 @@
+Reescreva o texto abaixo mudando o tom para {{PARAM}}, mantendo o idioma e o significado originais. Responda apenas com o texto reescrito, sem comentários.
+
+{{TEXT}}
